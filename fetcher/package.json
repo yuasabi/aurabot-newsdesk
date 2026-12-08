@@ -1,0 +1,15 @@
+{
+  "name": "newsdesk-fetcher",
+  "version": "1.0.0",
+  "description": "为 aurabot 新闻台抓 RSS、按口味打分、写 news.json",
+  "type": "module",
+  "scripts": {
+    "fetch": "node feed.mjs",
+    "push": "node push-qq.mjs"
+  },
+  "keywords": ["news", "rss", "aurabot", "newsdesk"],
+  "license": "MIT",
+  "dependencies": {
+    "undici": "^7.30.2"
+  }
+}

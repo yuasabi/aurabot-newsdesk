@@ -1,0 +1,11 @@
+﻿node_modules/
+news.json
+news.md
+seen.json
+feedback.json
+interests.json
+*.log
+*.bak
+*.bak-*
+.aurabot-cache/
+.DS_Store
